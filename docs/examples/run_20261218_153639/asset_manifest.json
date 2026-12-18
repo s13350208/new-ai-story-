@@ -1,0 +1,143 @@
+[
+  {
+    "asset_type": "character",
+    "asset_id": "char_1",
+    "name": "女子",
+    "file": "ref_char_char_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Highly polished semi-realistic digital illustration, Chinese donghua CG style, glamorous young East Asian character, delicate doll-like face, large bright expressive eyes, flawless smooth fair skin with a soft glow, ultra-refined detailed rendering. Waist-up portrait of an East Asian woman in her early 20s, long glossy black hair with soft side bangs, slim build, small delicate doll-like face, large bright eyes, fair flawless skin, wearing a bright red dress. Facing the camera, relaxed neutral expression, face clearly visible. The entire head and shoulders are visible with empty space around them. Plain light gray studio background, soft even lighting. One person only.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_1",
+    "name": "包包",
+    "file": "ref_prop_prop_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Highly polished semi-realistic digital illustration, Chinese donghua CG style, soft cinematic backlighting with warm light flare, ultra-refined detailed rendering. Reference image of a simple daily shoulder bag. One complete object, shape, color and material clearly visible. Simple neutral background, soft even lighting.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_001",
+    "name": "教室走廊",
+    "file": "ref_scene_001.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Highly polished semi-realistic digital illustration, Chinese donghua CG style, soft cinematic backlighting with warm light flare, ultra-refined detailed rendering. Wide establishing shot of an empty, unoccupied school hallway. a bright school hallway with clean walls, smooth floor, and a classroom door ahead. Clearly visible: hallway wall, classroom door, a wooden classroom door. natural daylight. Only the static environment is shown.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_ids": [
+      1,
+      2
+    ]
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_002",
+    "name": "教室內部",
+    "file": "ref_scene_002.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Highly polished semi-realistic digital illustration, Chinese donghua CG style, soft cinematic backlighting with warm light flare, ultra-refined detailed rendering. Wide establishing shot of an empty, unoccupied inside a classroom. a tidy classroom interior with desks and chairs under bright light. Clearly visible: classroom desks and chairs, classroom door, a wooden classroom door. indoor natural light. Only the static environment is shown.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_ids": [
+      3
+    ]
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_1",
+    "name": "Shot 1",
+    "file": "keyframe_shot_01.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Highly polished semi-realistic digital illustration, Chinese donghua CG style, glamorous young East Asian characters, delicate doll-like faces, large bright expressive eyes, flawless smooth fair skin with a soft glow, soft cinematic backlighting with warm light flare, dreamy bokeh background, ultra-refined detailed rendering. medium shot, 平視. the woman wearing a bright red dress and carrying a shoulder bag stands outside the classroom door. Characters: the woman: an East Asian woman in her early 20s, long glossy black hair with soft side bangs, slim build, small delicate doll-like face, large bright eyes, fair flawless skin, wearing a bright red dress. Objects: a simple daily shoulder bag; a wooden classroom door. Setting: a school hallway, a bright school hallway with clean walls, smooth floor, and a classroom door ahead. natural daylight. Reference images: the first reference image shows the woman (character); the second reference image shows a school hallway (scene); the third reference image shows a shoulder bag (prop_or_animal). Keep the exact same faces, hair and clothing as the character references. Natural mid-action pose, calm relaxed expression, head level, face clearly visible.",
+    "review_context": "原始劇情：穿紅色洋裝的女子背著包包要進教室上課\n鏡頭位置：Shot 1 / 3\n本鏡頭場景：教室走廊\n本鏡頭要呈現的動作：穿紅色洋裝的女子背著包包站在教室門外準備上課\n畫面描述：穿紅色洋裝的女子背著包包站在教室門外，神情自然\n景別：中景\n拍攝時間：4.0 秒\n環境元素：走廊牆壁、教室門",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_id": 1,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_2",
+    "name": "Shot 2",
+    "file": "keyframe_shot_02.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Highly polished semi-realistic digital illustration, Chinese donghua CG style, glamorous young East Asian characters, delicate doll-like faces, large bright expressive eyes, flawless smooth fair skin with a soft glow, soft cinematic backlighting with warm light flare, dreamy bokeh background, ultra-refined detailed rendering. medium shot, 平視. the woman wearing a bright red dress and carrying a shoulder bag walks toward the classroom door and pushes it open. Characters: the woman: an East Asian woman in her early 20s, long glossy black hair with soft side bangs, slim build, small delicate doll-like face, large bright eyes, fair flawless skin, wearing a bright red dress. Objects: a simple daily shoulder bag; a wooden classroom door. Setting: a school hallway, a bright school hallway with clean walls and a classroom door ahead. natural daylight. Reference images: the first reference image shows the woman (character); the second reference image shows a school hallway (scene); the third reference image shows a shoulder bag (prop_or_animal). Keep the exact same faces, hair and clothing as the character references. Natural mid-action pose, calm relaxed expression, head level, face clearly visible.",
+    "review_context": "原始劇情：穿紅色洋裝的女子背著包包要進教室上課\n鏡頭位置：Shot 2 / 3\n本鏡頭場景：教室走廊\n本鏡頭要呈現的動作：穿紅色洋裝的女子背著包包走向教室門並推開門\n畫面描述：穿紅色洋裝的女子背著包包走向教室門，伸手推開門\n景別：中景\n拍攝時間：4.0 秒\n環境元素：走廊牆壁、教室門",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_id": 2,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_3",
+    "name": "Shot 3",
+    "file": "keyframe_shot_03.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Highly polished semi-realistic digital illustration, Chinese donghua CG style, glamorous young East Asian characters, delicate doll-like faces, large bright expressive eyes, flawless smooth fair skin with a soft glow, soft cinematic backlighting with warm light flare, dreamy bokeh background, ultra-refined detailed rendering. wide shot, 平視. the woman wearing a bright red dress and carrying a shoulder bag walks into the classroom. Characters: the woman: an East Asian woman in her early 20s, long glossy black hair with soft side bangs, slim build, small delicate doll-like face, large bright eyes, fair flawless skin, wearing a bright red dress. Objects: a simple daily shoulder bag; a wooden classroom door. Setting: inside a classroom, a tidy classroom interior with desks and chairs under bright light. indoor natural light. Reference images: the first reference image shows the woman (character); the second reference image shows inside a classroom (scene); the third reference image shows a shoulder bag (prop_or_animal). Keep the exact same faces, hair and clothing as the character references. Natural mid-action pose, calm relaxed expression, head level, face clearly visible.\n\nUSER REVISION HISTORY:\n1. 包包不見了\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n7. The LAST reference image is the PREVIOUS VERSION\n   of this exact asset.\n   Treat the last reference image as the base image to be edited.\n   Modify only the parts the user asked to change.\n   Preserve everything else from that image\n   (identity, clothing, pose, composition, environment).\n",
+    "review_context": "原始劇情：穿紅色洋裝的女子背著包包要進教室上課\n鏡頭位置：Shot 3 / 3\n本鏡頭場景：教室內部\n本鏡頭要呈現的動作：穿紅色洋裝的女子背著包包走進教室準備上課\n畫面描述：穿紅色洋裝的女子背著包包走進教室內部\n景別：全景\n拍攝時間：4.0 秒\n環境元素：教室桌椅、教室門",
+    "revision_history": [
+      "包包不見了"
+    ],
+    "edit_history": [
+      {
+        "regeneration": 1,
+        "feedback": "包包不見了",
+        "edit_reference_file": "_edit_ref_keyframe_shot_03_v01.png"
+      }
+    ],
+    "regeneration_count": 1,
+    "shot_id": 3,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_002.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  }
+]

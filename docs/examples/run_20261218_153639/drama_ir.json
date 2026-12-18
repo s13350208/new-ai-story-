@@ -1,0 +1,175 @@
+{
+  "story_id": "short_story",
+  "style": "manhua_cg",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "女子",
+      "gender": "女",
+      "appearance": "未指定",
+      "current_clothing": "未指定",
+      "name_en": "the woman",
+      "identity_en": "an East Asian woman in her early 20s, long glossy black hair with soft side bangs, slim build, small delicate doll-like face, large bright eyes, fair flawless skin",
+      "clothing_en": "a bright red dress"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "包包",
+      "description": "日常使用的包包，外觀未指定",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
+      "current_wearer": "char_1",
+      "current_location": "char_1身上",
+      "status": "背在身上",
+      "is_fixed_in_scene": false,
+      "name_en": "a shoulder bag",
+      "description_en": "a simple daily shoulder bag"
+    },
+    "prop_2": {
+      "prop_id": "prop_2",
+      "name": "教室門",
+      "description": "教室的木製大門",
+      "original_owner": "未指定",
+      "current_holder": "未指定",
+      "current_wearer": "未指定",
+      "current_location": "教室入口",
+      "status": "關閉",
+      "is_fixed_in_scene": true,
+      "name_en": "a classroom door",
+      "description_en": "a wooden classroom door"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "教室走廊",
+      "scene_description": "明亮的學校走廊，牆壁整潔，地面平坦，前方有一扇教室門",
+      "environment_elements": [
+        "走廊牆壁",
+        "教室門"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿紅色洋裝的女子背著包包站在教室門外準備上課",
+      "visual_description": "穿紅色洋裝的女子背著包包站在教室門外，神情自然",
+      "shot_type": "中景",
+      "camera_angle": "平視",
+      "camera_movement": "固定",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "自然光",
+      "state_before": {
+        "prop_1": "背在身上",
+        "prop_2": "關閉"
+      },
+      "state_after": {
+        "prop_1": "背在身上",
+        "prop_2": "關閉"
+      },
+      "location_en": "a school hallway",
+      "scene_en": "a bright school hallway with clean walls, smooth floor, and a classroom door ahead",
+      "environment_en": [
+        "hallway wall",
+        "classroom door"
+      ],
+      "shot_type_en": "medium shot",
+      "action_en": "the woman wearing a bright red dress and carrying a shoulder bag stands outside the classroom door",
+      "lighting_en": "natural daylight"
+    },
+    {
+      "shot_id": 2,
+      "location": "教室走廊",
+      "scene_description": "明亮的學校走廊，牆壁整潔，前方有一扇教室門",
+      "environment_elements": [
+        "走廊牆壁",
+        "教室門"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿紅色洋裝的女子背著包包走向教室門並推開門",
+      "visual_description": "穿紅色洋裝的女子背著包包走向教室門，伸手推開門",
+      "shot_type": "中景",
+      "camera_angle": "平視",
+      "camera_movement": "推鏡",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "自然光",
+      "state_before": {
+        "prop_1": "背在身上",
+        "prop_2": "關閉"
+      },
+      "state_after": {
+        "prop_1": "背在身上",
+        "prop_2": "開啟"
+      },
+      "location_en": "a school hallway",
+      "scene_en": "a bright school hallway with clean walls and a classroom door ahead",
+      "environment_en": [
+        "hallway wall",
+        "classroom door"
+      ],
+      "shot_type_en": "medium shot",
+      "action_en": "the woman wearing a bright red dress and carrying a shoulder bag walks toward the classroom door and pushes it open",
+      "lighting_en": "natural daylight"
+    },
+    {
+      "shot_id": 3,
+      "location": "教室內部",
+      "scene_description": "整潔的教室內部，擺放著桌椅，光線明亮",
+      "environment_elements": [
+        "教室桌椅",
+        "教室門"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿紅色洋裝的女子背著包包走進教室準備上課",
+      "visual_description": "穿紅色洋裝的女子背著包包走進教室內部",
+      "shot_type": "全景",
+      "camera_angle": "平視",
+      "camera_movement": "固定",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "室內自然光",
+      "state_before": {
+        "prop_1": "背在身上",
+        "prop_2": "開啟"
+      },
+      "state_after": {
+        "prop_1": "背在身上",
+        "prop_2": "開啟"
+      },
+      "location_en": "inside a classroom",
+      "scene_en": "a tidy classroom interior with desks and chairs under bright light",
+      "environment_en": [
+        "classroom desks and chairs",
+        "classroom door"
+      ],
+      "shot_type_en": "wide shot",
+      "action_en": "the woman wearing a bright red dress and carrying a shoulder bag walks into the classroom",
+      "lighting_en": "indoor natural light"
+    }
+  ]
+}
