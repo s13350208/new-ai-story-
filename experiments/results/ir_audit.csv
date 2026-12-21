@@ -1,0 +1,11 @@
+story_id,empty_name_en,not_east_asian,vague_location,duplicate_props,expression_in_action,dict_state_values,max_ref_items_per_shot,over_4_refs
+s01,0,0,0,0,0,0,3,0
+s02,0,0,0,0,0,0,4,0
+s03,0,0,0,0,0,0,3,0
+s04,0,0,0,0,0,0,3,0
+s05,0,0,0,0,0,0,3,0
+s06,0,0,0,1,0,0,5,1
+s07,0,0,0,0,0,0,3,0
+s08,0,0,0,0,0,6,4,0
+s09,0,0,0,0,0,0,3,0
+s10,0,0,0,0,0,0,3,0

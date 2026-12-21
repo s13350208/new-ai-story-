@@ -4,168 +4,188 @@
   "characters": {
     "char_1": {
       "character_id": "char_1",
-      "name": "藍色洋裝捲頭髮的女子",
+      "name": "女子",
       "gender": "女",
-      "appearance": "未指定",
-      "current_clothing": "未指定",
+      "appearance": "捲頭髮",
+      "current_clothing": "藍色洋裝",
       "name_en": "the woman",
-      "identity_en": "an East Asian woman in her early 20s, long curly black hair, slim build, small delicate doll-like face, large bright eyes, fair flawless skin",
-      "clothing_en": "a blue dress"
+      "identity_en": "an East Asian woman in her early 20s, long curly dark hair, slim build, small delicate doll-like face, large bright eyes, fair flawless skin",
+      "clothing_en": "a bright blue dress"
     }
   },
   "props": {
     "prop_1": {
       "prop_id": "prop_1",
       "name": "蛋糕",
-      "description": "精緻的慶生蛋糕，外觀未指定",
-      "original_owner": "char_1",
-      "current_holder": "char_1",
+      "description": "生日蛋糕",
+      "original_owner": "女子",
+      "current_holder": "女子",
       "current_wearer": "未指定",
-      "current_location": "char_1的手上",
+      "current_location": "女子手上",
       "status": "完整",
       "is_fixed_in_scene": false,
-      "name_en": "a cake",
-      "description_en": "a frosted celebration cake in a box"
+      "name_en": "cake",
+      "description_en": "a round frosted birthday cake with candles"
     },
     "prop_2": {
       "prop_id": "prop_2",
-      "name": "派對場地大門",
-      "description": "固定在派對場地的木門",
+      "name": "派對裝飾",
+      "description": "固定在派對現場的彩帶與氣球",
       "original_owner": "未指定",
       "current_holder": "未指定",
       "current_wearer": "未指定",
-      "current_location": "派對場地入口",
-      "status": "關閉",
+      "current_location": "派對現場牆面",
+      "status": "展示中",
       "is_fixed_in_scene": true,
-      "name_en": "the party venue door",
-      "description_en": "a wooden door at the entrance of a party venue"
+      "name_en": "party decorations",
+      "description_en": "colorful balloons and streamers attached to the wall"
+    },
+    "prop_3": {
+      "prop_id": "prop_3",
+      "name": "派對桌",
+      "description": "擺放派對物品的桌子",
+      "original_owner": "未指定",
+      "current_holder": "未指定",
+      "current_wearer": "未指定",
+      "current_location": "派對現場中央",
+      "status": "放置中",
+      "is_fixed_in_scene": true,
+      "name_en": "party table",
+      "description_en": "a wooden table covered with a white tablecloth"
     }
   },
   "shots": [
     {
       "shot_id": 1,
       "location": "未指定",
-      "scene_description": "戶外街道背景，女子手持蛋糕準備出發前往派對",
+      "scene_description": "裝飾著彩帶氣球與派對桌的派對現場",
       "environment_elements": [
-        "街道",
-        "樹木"
-      ],
-      "character_ids": [
-        "char_1"
-      ],
-      "prop_ids": [
-        "prop_1"
-      ],
-      "action": "藍色洋裝捲頭髮的女子拿著蛋糕站在街上",
-      "visual_description": "藍色洋裝捲頭髮的女子拿著蛋糕站在街上",
-      "shot_type": "Medium Shot",
-      "camera_angle": "Eye-level",
-      "camera_movement": "Static",
-      "duration_seconds": 3.0,
-      "expressions": {
-        "char_1": "平靜"
-      },
-      "lighting": "Natural daylight",
-      "state_before": {
-        "char_1": "在街上",
-        "prop_1": "在女子手上"
-      },
-      "state_after": {
-        "char_1": "在街上",
-        "prop_1": "在女子手上"
-      },
-      "location_en": "a quiet residential street",
-      "scene_en": "a quiet residential street lined with trees, paved sidewalk, soft daylight",
-      "environment_en": [
-        "street",
-        "trees"
-      ],
-      "shot_type_en": "medium shot",
-      "action_en": "the woman holds a cake in her hands on the street",
-      "lighting_en": "natural daylight"
-    },
-    {
-      "shot_id": 2,
-      "location": "未指定",
-      "scene_description": "派對場地入口處，女子帶著蛋糕移動",
-      "environment_elements": [
-        "派對場地大門"
+        "派對裝飾",
+        "派對桌"
       ],
       "character_ids": [
         "char_1"
       ],
       "prop_ids": [
         "prop_1",
-        "prop_2"
+        "prop_2",
+        "prop_3"
       ],
-      "action": "藍色洋裝捲頭髮的女子帶著蛋糕走向派對入口",
-      "visual_description": "藍色洋裝捲頭髮的女子帶著蛋糕走向派對入口",
-      "shot_type": "Medium Shot",
-      "camera_angle": "Eye-level",
-      "camera_movement": "Panning",
-      "duration_seconds": 4.0,
-      "expressions": {
-        "char_1": "平靜"
-      },
-      "lighting": "Warm indoor lighting",
-      "state_before": {
-        "char_1": "在街上",
-        "prop_1": "在女子手上",
-        "prop_2": "關閉"
-      },
-      "state_after": {
-        "char_1": "在派對入口",
-        "prop_1": "在女子手上",
-        "prop_2": "關閉"
-      },
-      "location_en": "a party venue entrance",
-      "scene_en": "a party venue entrance with a closed wooden door, warm lighting",
-      "environment_en": [
-        "party venue door"
-      ],
-      "shot_type_en": "medium shot",
-      "action_en": "the woman walks toward the party venue door carrying the cake",
-      "lighting_en": "warm indoor lighting"
-    },
-    {
-      "shot_id": 3,
-      "location": "未指定",
-      "scene_description": "派對內部，女子拿著蛋糕準備幫朋友慶生",
-      "environment_elements": [
-        "派對場地"
-      ],
-      "character_ids": [
-        "char_1"
-      ],
-      "prop_ids": [
-        "prop_1"
-      ],
-      "action": "藍色洋裝捲頭髮的女子帶著蛋糕抵達派對現場準備幫朋友慶生",
-      "visual_description": "藍色洋裝捲頭髮的女子帶著蛋糕抵達派對現場準備幫朋友慶生",
-      "shot_type": "Medium Shot",
+      "action": "藍色捲髮女子拿著蛋糕進入派對現場",
+      "visual_description": "穿著藍色洋裝、留著捲髮的女子手持生日蛋糕走進佈置好的派對空間",
+      "shot_type": "Wide Shot",
       "camera_angle": "Eye-level",
       "camera_movement": "Static",
       "duration_seconds": 4.0,
       "expressions": {
         "char_1": "平靜"
       },
-      "lighting": "Warm indoor lighting",
+      "lighting": "Bright indoor lighting",
       "state_before": {
-        "char_1": "在派對入口",
-        "prop_1": "在女子手上"
+        "char_1": "未進入派對現場",
+        "prop_1": "完整"
       },
       "state_after": {
-        "char_1": "在派對現場",
-        "prop_1": "在女子手上"
+        "char_1": "已進入派對現場",
+        "prop_1": "完整"
       },
-      "location_en": "a party venue interior",
-      "scene_en": "a decorated party venue interior with warm festive lighting",
+      "location_en": "a decorated party venue",
+      "scene_en": "a decorated party venue with colorful balloons and a party table",
       "environment_en": [
-        "party venue"
+        "party decorations",
+        "party table"
+      ],
+      "shot_type_en": "wide shot",
+      "action_en": "the woman in a blue dress with curly hair walks into the decorated party venue holding the cake with both hands",
+      "lighting_en": "bright indoor lighting"
+    },
+    {
+      "shot_id": 2,
+      "location": "未指定",
+      "scene_description": "裝飾著彩帶氣球與派對桌的派對現場",
+      "environment_elements": [
+        "派對裝飾",
+        "派對桌"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2",
+        "prop_3"
+      ],
+      "action": "女子走向派對桌準備為朋友慶生",
+      "visual_description": "藍色洋裝捲髮女子手捧蛋糕走向派對桌",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Pan",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Bright indoor lighting",
+      "state_before": {
+        "char_1": "已進入派對現場",
+        "prop_1": "完整"
+      },
+      "state_after": {
+        "char_1": "站在派對桌旁",
+        "prop_1": "完整"
+      },
+      "location_en": "a decorated party venue",
+      "scene_en": "a decorated party venue with party decorations and a table",
+      "environment_en": [
+        "party decorations",
+        "party table"
       ],
       "shot_type_en": "medium shot",
-      "action_en": "the woman holds the cake inside the party venue to celebrate her friend's birthday",
-      "lighting_en": "warm indoor lighting"
+      "action_en": "the woman walks toward the party table holding the cake to celebrate her friend's birthday",
+      "lighting_en": "bright indoor lighting"
+    },
+    {
+      "shot_id": 3,
+      "location": "未指定",
+      "scene_description": "裝飾著彩帶氣球與派對桌的派對現場",
+      "environment_elements": [
+        "派對裝飾",
+        "派對桌"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2",
+        "prop_3"
+      ],
+      "action": "女子將蛋糕放在派對桌上幫朋友慶生",
+      "visual_description": "藍色洋裝捲髮女子把蛋糕放置在派對桌中央",
+      "shot_type": "Close-up",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Bright indoor lighting",
+      "state_before": {
+        "char_1": "站在派對桌旁",
+        "prop_1": "完整"
+      },
+      "state_after": {
+        "char_1": "完成慶生物品放置",
+        "prop_1": "放置於桌上"
+      },
+      "location_en": "a decorated party venue",
+      "scene_en": "a decorated party venue focusing on the party table",
+      "environment_en": [
+        "party decorations",
+        "party table"
+      ],
+      "shot_type_en": "close-up",
+      "action_en": "the woman places the cake onto the party table for the birthday celebration",
+      "lighting_en": "bright indoor lighting"
     }
   ]
 }

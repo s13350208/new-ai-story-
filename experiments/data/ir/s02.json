@@ -7,7 +7,7 @@
       "name": "男性",
       "gender": "男",
       "appearance": "未指定",
-      "current_clothing": "未指定",
+      "current_clothing": "黑色襯衫",
       "name_en": "the man",
       "identity_en": "an East Asian man in his mid 20s, short neat black hair, slim athletic build, sharp jawline, delicate handsome features, clear defined eyes, fair clean skin",
       "clothing_en": "a plain black button-up shirt and dark pants"
@@ -17,38 +17,39 @@
     "prop_1": {
       "prop_id": "prop_1",
       "name": "拉不拉多",
-      "description": "黃色毛髮的大型犬",
-      "original_owner": "男性",
-      "current_holder": "男性",
+      "description": "一隻黃色拉不拉多犬，體型中等，毛色金黃。",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
       "current_wearer": "未指定",
-      "current_location": "未指定",
-      "status": "清醒",
+      "current_location": "街道",
+      "status": "興奮",
       "is_fixed_in_scene": false,
-      "name_en": "a yellow Labrador retriever",
-      "description_en": "a large yellow Labrador retriever with short fur"
+      "name_en": "the Labrador retriever",
+      "description_en": "a medium-sized golden yellow Labrador retriever with short fur"
     },
     "prop_2": {
       "prop_id": "prop_2",
       "name": "牽繩",
-      "description": "連接狗狗與主人的牽繩，外觀未指定",
-      "original_owner": "男性",
-      "current_holder": "男性",
+      "description": "一條連接拉不拉多的狗牽繩。",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
       "current_wearer": "未指定",
-      "current_location": "未指定",
+      "current_location": "char_1的手上",
       "status": "使用中",
       "is_fixed_in_scene": false,
-      "name_en": "a dog leash",
-      "description_en": "a standard black dog leash"
+      "name_en": "the dog leash",
+      "description_en": "a standard black nylon dog leash attached to a collar"
     }
   },
   "shots": [
     {
       "shot_id": 1,
-      "location": "街道",
-      "scene_description": "一條戶外街道，兩旁有商店",
+      "location": "未指定",
+      "scene_description": "一條街道，兩旁有商店建築與行人步道。",
       "environment_elements": [
-        "街道",
-        "商店"
+        "商店建築",
+        "行人步道",
+        "街道"
       ],
       "character_ids": [
         "char_1"
@@ -57,9 +58,9 @@
         "prop_1",
         "prop_2"
       ],
-      "action": "黑色襯衫的男性站在街道上，手握牽繩準備出發逛街",
-      "visual_description": "穿著黑色襯衫的男性站在街道旁，手握牽繩，身旁站著黃色拉不拉多",
-      "shot_type": "Medium Shot",
+      "action": "穿著黑色襯衫的男性站在街道上，手握牽繩準備出發逛街。",
+      "visual_description": "穿著黑色襯衫的男性站在街道邊，手裡握著牽繩，身旁站著黃色拉不拉多犬。",
+      "shot_type": "Wide Shot",
       "camera_angle": "Eye-level",
       "camera_movement": "Static",
       "duration_seconds": 4.0,
@@ -70,30 +71,32 @@
       "state_before": {
         "char_1": "準備逛街",
         "prop_1": "靜止",
-        "prop_2": "握在手中"
+        "prop_2": "準備使用"
       },
       "state_after": {
-        "char_1": "準備逛街",
-        "prop_1": "靜止",
-        "prop_2": "握在手中"
+        "char_1": "開始逛街",
+        "prop_1": "行走",
+        "prop_2": "使用中"
       },
-      "location_en": "a commercial street",
-      "scene_en": "a commercial street lined with shops, paved sidewalk, clear daylight",
+      "location_en": "a street",
+      "scene_en": "a street lined with shops, paved pedestrian walkway, daylight",
       "environment_en": [
-        "street",
-        "shops"
+        "shop buildings",
+        "pedestrian walkway",
+        "street"
       ],
-      "shot_type_en": "medium shot",
-      "action_en": "the man stands on the street holding the dog leash, with the yellow Labrador retriever by his side",
+      "shot_type_en": "wide shot",
+      "action_en": "the man wearing a black shirt stands on a street holding the leash, with the yellow Labrador retriever by his side",
       "lighting_en": "natural daylight"
     },
     {
       "shot_id": 2,
-      "location": "街道",
-      "scene_description": "一條戶外街道，兩旁有商店",
+      "location": "未指定",
+      "scene_description": "一條街道，周圍有逛街的人群與店面。",
       "environment_elements": [
-        "街道",
-        "商店"
+        "商店建築",
+        "行人步道",
+        "街道"
       ],
       "character_ids": [
         "char_1"
@@ -102,43 +105,45 @@
         "prop_1",
         "prop_2"
       ],
-      "action": "黑色襯衫的男性牽著拉不拉多沿著街道向前漫步逛街",
-      "visual_description": "穿著黑色襯衫的男性手握牽繩，帶著拉不拉多在街道上向前走",
-      "shot_type": "Full Shot",
+      "action": "穿著黑色襯衫的男性手拉著牽繩，帶著拉不拉多在街道上向前走。",
+      "visual_description": "穿著黑色襯衫的男性手握牽繩，牽著黃色拉不拉多犬沿著街道向前步行。",
+      "shot_type": "Medium Shot",
       "camera_angle": "Eye-level",
-      "camera_movement": "Panning",
+      "camera_movement": "Tracking",
       "duration_seconds": 5.0,
       "expressions": {
         "char_1": "平靜"
       },
       "lighting": "Natural daylight",
       "state_before": {
-        "char_1": "準備逛街",
-        "prop_1": "靜止",
-        "prop_2": "握在手中"
-      },
-      "state_after": {
-        "char_1": "正在逛街",
-        "prop_1": "移動中",
+        "char_1": "開始逛街",
+        "prop_1": "行走",
         "prop_2": "使用中"
       },
-      "location_en": "a commercial street",
-      "scene_en": "a commercial street lined with shops, paved sidewalk, clear daylight",
+      "state_after": {
+        "char_1": "逛街中",
+        "prop_1": "行走",
+        "prop_2": "使用中"
+      },
+      "location_en": "a street",
+      "scene_en": "a street with shops along the sidewalk, daylight",
       "environment_en": [
-        "street",
-        "shops"
+        "shop buildings",
+        "pedestrian walkway",
+        "street"
       ],
-      "shot_type_en": "full shot",
-      "action_en": "the man walks along the street holding the leash, leading the yellow Labrador retriever forward",
+      "shot_type_en": "medium shot",
+      "action_en": "the man wearing a black shirt walks the yellow Labrador retriever along the street path, holding the leash in his right hand",
       "lighting_en": "natural daylight"
     },
     {
       "shot_id": 3,
-      "location": "街道",
-      "scene_description": "一條戶外街道，兩旁有商店",
+      "location": "未指定",
+      "scene_description": "一條街道，街道延伸至遠方。",
       "environment_elements": [
-        "街道",
-        "商店"
+        "商店建築",
+        "行人步道",
+        "街道"
       ],
       "character_ids": [
         "char_1"
@@ -147,34 +152,35 @@
         "prop_1",
         "prop_2"
       ],
-      "action": "黑色襯衫的男性牽著拉不拉多在街道旁暫時停下腳步，結束逛街過程",
-      "visual_description": "穿著黑色襯衫的男性停在街道旁，拉不拉多乖巧地坐在旁邊，牽繩維持在手中",
-      "shot_type": "Medium Shot",
+      "action": "穿著黑色襯衫的男性牽著拉不拉多繼續向前漫步逛街。",
+      "visual_description": "穿著黑色襯衫的男性與黃色拉不拉多犬在街道上漫步，背影向街道深處走去。",
+      "shot_type": "Wide Shot",
       "camera_angle": "Eye-level",
-      "camera_movement": "Static",
+      "camera_movement": "Pan",
       "duration_seconds": 4.0,
       "expressions": {
         "char_1": "平靜"
       },
       "lighting": "Natural daylight",
       "state_before": {
-        "char_1": "正在逛街",
-        "prop_1": "移動中",
+        "char_1": "逛街中",
+        "prop_1": "行走",
         "prop_2": "使用中"
       },
       "state_after": {
-        "char_1": "逛街完成",
-        "prop_1": "靜止",
-        "prop_2": "握在手中"
+        "char_1": "逛街結束",
+        "prop_1": "漫步",
+        "prop_2": "使用中"
       },
-      "location_en": "a commercial street",
-      "scene_en": "a commercial street lined with shops, paved sidewalk, clear daylight",
+      "location_en": "a street",
+      "scene_en": "a street with shops along the sidewalk, daylight",
       "environment_en": [
-        "street",
-        "shops"
+        "shop buildings",
+        "pedestrian walkway",
+        "street"
       ],
-      "shot_type_en": "medium shot",
-      "action_en": "the man stops walking along the street, holding the leash connected to the yellow Labrador retriever",
+      "shot_type_en": "wide shot",
+      "action_en": "the man wearing a black shirt continues walking forward with the Labrador retriever on the street",
       "lighting_en": "natural daylight"
     }
   ]

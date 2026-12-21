@@ -71,7 +71,7 @@ for run in sorted((ROOT / "outputs/exp").glob("[AB]_*/s*")):
             "condition": cond,
             "story_id": story,
             "shot_id": s.shot_id,
-            "dino_to_ref": cos(vecs[s.shot_id], ref_vec),
+            "dino_to_ref": cos(vecs[s.shot_id], ref_vec) if len(ir.characters) == 1 else "",
             "dino_pair_mean": pair_mean,
             "clip_text": cos(clip_img(p), clip_txt(s.action_en)),
         })

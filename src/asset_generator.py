@@ -229,13 +229,6 @@ STYLE_PRESETS = {
 
 }
 
-STYLE_NO_PEOPLE = {
-    "manhua_cg": ( ... ),
-}
-
-
-def _style_text_no_people(style):
-    return STYLE_NO_PEOPLE.get(style, _style_text(style))
 
 STYLE_VARIANTS = {
     "manhua_cg": {
@@ -291,6 +284,12 @@ def _noun(text):
 
 def _is_placeholder_place(text):
     return str(text).strip().lower().startswith("an ordinary neutral place")
+
+def _scene_key(shot):
+    """場景分組用的 key：中文地點未指定時，改用英文地點。"""
+    if not _is_unspecified(shot.location):
+        return _text(shot.location)
+    return _en(shot.location_en, "未指定")
 
 # ==================================================
 # 3. Cloudflare API 錯誤類別
@@ -936,7 +935,7 @@ def build_animal_with_accessory_prompt(animal, accessories, style=DEFAULT_STYLE)
     )
 
     return (
-        f"{_style_text(style)}. Reference image of {animal_text}, "
+        f"{_style_for_objects(style)}. Reference image of {animal_text}, "
         f"with {accessories_text} attached to it. "
         "One complete animal standing naturally, head, body and all four "
         "legs visible, face clearly visible. "
@@ -1068,6 +1067,11 @@ def build_shot_keyframe_prompt(
     if setting:
         sentences.append("Setting: " + ", ".join(setting))
 
+    visible = [x for x in shot.environment_en if not _is_unspecified(x)]
+
+    if visible:
+        sentences.append("Visible in the scene: " + ", ".join(visible))
+
     if not _is_unspecified(shot.lighting_en):
         sentences.append(shot.lighting_en)
 
@@ -1077,9 +1081,11 @@ def build_shot_keyframe_prompt(
     if text_only_labels:
         sentences.append("Also in the scene: " + ", ".join(text_only_labels))
 
-    sentences.append(
-        "Keep the exact same faces, hair and clothing as the character references"
-    )
+    if refs:
+        sentences.append(
+            "Keep the exact same faces, hair and clothing as the character references"
+        )
+
     sentences.append(
         "Natural mid-action pose, calm relaxed expression, "
         "head level, face clearly visible"
@@ -1965,9 +1971,7 @@ def generate_reference_assets(
 
     for shot in ir.shots:
 
-        location = _text(
-            shot.location
-        )
+        location = _scene_key(shot)
 
         scene_groups.setdefault(
             location,
@@ -2013,9 +2017,7 @@ def generate_reference_assets(
 
                     path,
 
-                    width=768,
-
-                    height=512,
+                    width=1024, height=576,
 
                     reference_paths=(
                         extra_reference_paths or []
@@ -2091,10 +2093,7 @@ def generate_reference_assets(
 
             continue
 
-        location = _text(
-            shot.location
-        )
-
+        location = _scene_key(shot)
         missing = []
 
         for char_id in shot.character_ids:
@@ -2231,6 +2230,9 @@ def generate_reference_assets(
             MAX_REFERENCE_IMAGES:
         ]
 
+        if MAX_REFERENCE_IMAGES == 0:
+            text_only_items = []
+
         selected_paths = [
             item[2]
             for item in selected_items
@@ -2300,9 +2302,9 @@ def generate_reference_assets(
 
                     path,
 
-                    width=768,
+                    width=1024,
 
-                    height=512,
+                    height=576,
 
                     reference_paths=refs
 
@@ -2422,7 +2424,7 @@ def generate_reference_assets(
                     prop_paths[prop_id].name
                 )
 
-        location = _text(shot.location)
+        location = _scene_key(shot)
 
         if location in scene_paths:
 

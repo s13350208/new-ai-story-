@@ -9,23 +9,23 @@
       "appearance": "未指定",
       "current_clothing": "白色襯衫",
       "name_en": "the man",
-      "identity_en": "an East Asian man in his early 20s, short neat black hair, slim athletic build, sharp jawline, delicate handsome features, clear defined eyes, fair clean skin",
-      "clothing_en": "a clean white button-down shirt"
+      "identity_en": "an East Asian man in his mid 20s, short neat black hair, slim athletic build, sharp jawline, delicate handsome features, clear defined eyes, fair clean skin",
+      "clothing_en": "a white long-sleeve button-up shirt"
     }
   },
   "props": {
     "prop_1": {
       "prop_id": "prop_1",
       "name": "筆電",
-      "description": "金屬外觀的筆記型電腦",
+      "description": "外觀未指定的筆記型電腦，用於寫程式",
       "original_owner": "男生",
       "current_holder": "男生",
       "current_wearer": "未指定",
       "current_location": "咖啡廳桌上",
-      "status": "開啟使用中",
+      "status": "使用中",
       "is_fixed_in_scene": false,
-      "name_en": "a laptop",
-      "description_en": "a silver metallic laptop"
+      "name_en": "laptop",
+      "description_en": "a sleek modern laptop computer"
     },
     "prop_2": {
       "prop_id": "prop_2",
@@ -35,10 +35,10 @@
       "current_holder": "未指定",
       "current_wearer": "未指定",
       "current_location": "咖啡廳",
-      "status": "靜止",
+      "status": "固定",
       "is_fixed_in_scene": true,
-      "name_en": "a wooden table",
-      "description_en": "a smooth wooden cafe table"
+      "name_en": "cafe table",
+      "description_en": "a wooden cafe table"
     },
     "prop_3": {
       "prop_id": "prop_3",
@@ -48,20 +48,21 @@
       "current_holder": "未指定",
       "current_wearer": "未指定",
       "current_location": "咖啡廳",
-      "status": "靜止",
+      "status": "固定",
       "is_fixed_in_scene": true,
-      "name_en": "a chair",
-      "description_en": "a simple wooden chair"
+      "name_en": "cafe chair",
+      "description_en": "a comfortable wooden cafe chair"
     }
   },
   "shots": [
     {
       "shot_id": 1,
       "location": "咖啡廳",
-      "scene_description": "明亮的咖啡廳內部，擺放著木質桌椅，背景有柔和的光影與模糊的裝潢",
+      "scene_description": "採光良好的咖啡廳內部，擺放著木質桌椅，背景有柔和的室內光線與窗景。",
       "environment_elements": [
-        "桌子",
-        "椅子"
+        "木質桌子",
+        "椅子",
+        "窗戶"
       ],
       "character_ids": [
         "char_1"
@@ -71,133 +72,128 @@
         "prop_2",
         "prop_3"
       ],
-      "action": "穿著白色襯衫的男生坐在咖啡廳的椅子上，將筆電放在桌上準備開始寫程式",
-      "visual_description": "穿著白襯衫的男生坐在木椅上，面前的木桌上放著一台筆電，呈現準備工作的初始姿態",
-      "shot_type": "中景",
+      "action": "穿著白色襯衫的男生坐在咖啡廳的椅子上，面前的桌子放著筆電，準備開始寫程式。",
+      "visual_description": "男生坐在咖啡廳座位上，桌上放著筆電，環境呈現安靜的咖啡廳內部。",
+      "shot_type": "寬景鏡頭",
       "camera_angle": "平視",
-      "camera_movement": "固定",
+      "camera_movement": "靜止",
       "duration_seconds": 4.0,
       "expressions": {
         "char_1": "平靜"
       },
-      "lighting": "室內柔和光線",
+      "lighting": "室內自然光",
       "state_before": {
-        "char_1": "坐在咖啡廳",
-        "prop_1": "放在桌上",
-        "prop_2": "靜止",
-        "prop_3": "靜止"
+        "char_1": "坐著",
+        "prop_1": "放置在桌上",
+        "prop_2": "放置在場景中",
+        "prop_3": "放置在場景中"
       },
       "state_after": {
-        "char_1": "坐在咖啡廳準備寫程式",
-        "prop_1": "放在桌上開啟",
-        "prop_2": "靜止",
-        "prop_3": "靜止"
+        "char_1": "坐著",
+        "prop_1": "放置在桌上",
+        "prop_2": "放置在場景中",
+        "prop_3": "放置在場景中"
       },
-      "location_en": "a cozy modern cafe",
-      "scene_en": "a cozy modern cafe interior with warm lighting, wooden furniture, and blurred background",
+      "location_en": "a cozy cafe",
+      "scene_en": "interior of a cozy cafe with wooden tables and soft daylight from large windows",
       "environment_en": [
-        "a wooden table",
-        "a chair"
+        "wooden table",
+        "chair",
+        "window"
       ],
-      "shot_type_en": "medium shot",
-      "action_en": "the man wearing a white shirt sits on the chair in the cafe, placing the laptop on the table",
-      "lighting_en": "soft indoor lighting"
+      "shot_type_en": "wide shot",
+      "action_en": "the man sits on a cafe chair at a wooden table with a laptop placed in front of him",
+      "lighting_en": "soft indoor daylight"
     },
     {
       "shot_id": 2,
       "location": "咖啡廳",
-      "scene_description": "明亮的咖啡廳內部，木質桌椅與背景",
+      "scene_description": "咖啡廳內部局部特寫，木質桌面上放著筆電。",
       "environment_elements": [
-        "桌子",
-        "椅子"
+        "木質桌子"
       ],
       "character_ids": [
         "char_1"
       ],
       "prop_ids": [
         "prop_1",
-        "prop_2",
-        "prop_3"
+        "prop_2"
       ],
-      "action": "穿著白色襯衫的男生坐在桌前用筆電打字寫程式",
-      "visual_description": "穿著白襯衫的男生坐在桌前，雙手在筆電鍵盤上打字，螢幕亮起顯示程式碼畫面",
-      "shot_type": "特寫",
+      "action": "穿著白色襯衫的男生坐在桌前，雙手在筆電鍵盤上打字寫程式。",
+      "visual_description": "中景拍攝男生專注地操作筆電，手指在鍵盤上打字。",
+      "shot_type": "中景鏡頭",
       "camera_angle": "平視",
-      "camera_movement": "固定",
+      "camera_movement": "靜止",
       "duration_seconds": 5.0,
       "expressions": {
         "char_1": "專注"
       },
-      "lighting": "室內柔和光線",
+      "lighting": "室內自然光",
       "state_before": {
-        "char_1": "坐在咖啡廳準備寫程式",
-        "prop_1": "放在桌上開啟",
-        "prop_2": "靜止",
-        "prop_3": "靜止"
+        "char_1": "坐著",
+        "prop_1": "放置在桌上",
+        "prop_2": "放置在場景中",
+        "prop_3": "放置在場景中"
       },
       "state_after": {
-        "char_1": "正在用筆電寫程式",
+        "char_1": "坐著",
         "prop_1": "正在使用中",
-        "prop_2": "靜止",
-        "prop_3": "靜止"
+        "prop_2": "放置在場景中",
+        "prop_3": "放置在場景中"
       },
-      "location_en": "a cozy modern cafe",
-      "scene_en": "a cozy modern cafe interior with warm lighting, wooden furniture, and blurred background",
+      "location_en": "a cozy cafe",
+      "scene_en": "interior of a cozy cafe focused on the wooden table and seating area",
       "environment_en": [
-        "a wooden table",
-        "a chair"
+        "wooden table"
       ],
-      "shot_type_en": "close-up",
-      "action_en": "the man wearing a white shirt types on the laptop keyboard placed on the table",
-      "lighting_en": "soft indoor lighting"
+      "shot_type_en": "medium shot",
+      "action_en": "the man types on the laptop keyboard placed on the table",
+      "lighting_en": "soft indoor daylight"
     },
     {
       "shot_id": 3,
       "location": "咖啡廳",
-      "scene_description": "明亮的咖啡廳內部，木質桌椅與背景",
+      "scene_description": "咖啡廳桌面的近景特寫，筆電螢幕亮著程式碼畫面。",
       "environment_elements": [
-        "桌子",
-        "椅子"
+        "木質桌子"
       ],
       "character_ids": [
         "char_1"
       ],
       "prop_ids": [
         "prop_1",
-        "prop_2",
-        "prop_3"
+        "prop_2"
       ],
-      "action": "穿著白色襯衫的男生繼續在咖啡廳用筆電寫程式完成一段落",
-      "visual_description": "穿著白襯衫的男生維持坐在桌前的姿態，螢幕持續顯示程式碼，呈現專注寫程式的結果畫面",
-      "shot_type": "中景",
-      "camera_angle": "平視",
-      "camera_movement": "固定",
+      "action": "穿著白色襯衫的男生持續在筆電上寫程式，筆電螢幕顯示著程式碼。",
+      "visual_description": "近景特寫筆電螢幕與男生的手部動作，畫面聚焦於寫程式的過程。",
+      "shot_type": "近景鏡頭",
+      "camera_angle": "微俯角",
+      "camera_movement": "靜止",
       "duration_seconds": 4.0,
       "expressions": {
         "char_1": "平靜"
       },
-      "lighting": "室內柔和光線",
+      "lighting": "室內自然光",
       "state_before": {
-        "char_1": "正在用筆電寫程式",
+        "char_1": "坐著",
         "prop_1": "正在使用中",
-        "prop_2": "靜止",
-        "prop_3": "靜止"
+        "prop_2": "放置在場景中",
+        "prop_3": "放置在場景中"
       },
       "state_after": {
-        "char_1": "寫程式完成一段落",
-        "prop_1": "開啟使用中",
-        "prop_2": "靜止",
-        "prop_3": "靜止"
+        "char_1": "坐著",
+        "prop_1": "正在使用中",
+        "prop_2": "放置在場景中",
+        "prop_3": "放置在場景中"
       },
-      "location_en": "a cozy modern cafe",
-      "scene_en": "a cozy modern cafe interior with warm lighting, wooden furniture, and blurred background",
+      "location_en": "a cozy cafe",
+      "scene_en": "close-up view of the wooden cafe table and laptop",
       "environment_en": [
-        "a wooden table",
-        "a chair"
+        "wooden table"
       ],
-      "shot_type_en": "medium shot",
-      "action_en": "the man wearing a white shirt continues using the laptop on the table to write code",
-      "lighting_en": "soft indoor lighting"
+      "shot_type_en": "close-up shot",
+      "action_en": "the man continues typing code on the laptop on the table",
+      "lighting_en": "soft indoor daylight"
     }
   ]
 }

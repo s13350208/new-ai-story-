@@ -10,7 +10,7 @@
       "current_clothing": "白色襯衫",
       "name_en": "the man",
       "identity_en": "an East Asian man in his mid 20s, short neat black hair, slim athletic build, sharp jawline, delicate handsome features, clear defined eyes, fair clean skin",
-      "clothing_en": "a plain white button-down shirt and dark trousers"
+      "clothing_en": "a white long-sleeve button-down shirt and dark trousers"
     },
     "char_2": {
       "character_id": "char_2",
@@ -20,7 +20,7 @@
       "current_clothing": "綠色洋裝",
       "name_en": "the woman",
       "identity_en": "an East Asian woman in her early 20s, long glossy black hair with soft side bangs, slim build, small delicate doll-like face, large bright eyes, fair flawless skin",
-      "clothing_en": "an elegant green dress"
+      "clothing_en": "a green dress with a simple design"
     }
   },
   "props": {
@@ -31,20 +31,21 @@
       "original_owner": "男生",
       "current_holder": "男生",
       "current_wearer": "未指定",
-      "current_location": "男生手上",
-      "status": "完整",
+      "current_location": "男生手中",
+      "status": "完好",
       "is_fixed_in_scene": false,
-      "name_en": "bouquet of flowers",
-      "description_en": "a fresh bouquet of colorful flowers wrapped in simple paper"
+      "name_en": "flower bouquet",
+      "description_en": "a fresh flower bouquet wrapped in simple paper"
     }
   },
   "shots": [
     {
       "shot_id": 1,
       "location": "未指定",
-      "scene_description": "一個簡潔的場景，背景為柔和的光線與空間",
+      "scene_description": "一個光線明亮的室內環境，背景簡潔，地面平坦",
       "environment_elements": [
-        "地面"
+        "牆壁",
+        "地板"
       ],
       "character_ids": [
         "char_1",
@@ -53,8 +54,8 @@
       "prop_ids": [
         "prop_1"
       ],
-      "action": "穿白色襯衫的男生拿著花束，站在穿綠色洋裝的女生面前準備送出",
-      "visual_description": "穿白色襯衫的男生手持花束面對穿綠色洋裝的女生",
+      "action": "穿白色襯衫的男生手拿花束，站在穿綠色洋裝的女生面前準備送出",
+      "visual_description": "穿白色襯衫的男生手拿花束，面對著穿綠色洋裝的女生",
       "shot_type": "Medium Shot",
       "camera_angle": "Eye-level",
       "camera_movement": "Static",
@@ -65,46 +66,36 @@
       },
       "lighting": "Natural daylight",
       "state_before": {
-        "char_1": {
-          "position": "站立"
-        },
-        "char_2": {
-          "position": "站立"
-        },
         "prop_1": {
-          "holder": "男生",
-          "location": "男生手上",
-          "status": "完整"
+          "current_holder": "男生",
+          "current_location": "男生手中",
+          "status": "完好"
         }
       },
       "state_after": {
-        "char_1": {
-          "position": "站立"
-        },
-        "char_2": {
-          "position": "站立"
-        },
         "prop_1": {
-          "holder": "男生",
-          "location": "男生手上",
-          "status": "完整"
+          "current_holder": "男生",
+          "current_location": "男生手中",
+          "status": "完好"
         }
       },
-      "location_en": "a simple indoor or outdoor neutral space",
-      "scene_en": "a simple neutral space with soft daylight and clean background",
+      "location_en": "a bright indoor room",
+      "scene_en": "a clean indoor room with smooth walls and flat floor, soft daylight",
       "environment_en": [
-        "ground"
+        "walls",
+        "floor"
       ],
       "shot_type_en": "medium shot",
-      "action_en": "the man in a white shirt holds a bouquet of flowers, standing in front of the woman in a green dress preparing to give it",
+      "action_en": "the man holds a flower bouquet in his hands, standing in front of the woman",
       "lighting_en": "natural daylight"
     },
     {
       "shot_id": 2,
       "location": "未指定",
-      "scene_description": "一個簡潔的場景，背景為柔和的光線與空間",
+      "scene_description": "一個光線明亮的室內環境，背景簡潔，地面平坦",
       "environment_elements": [
-        "地面"
+        "牆壁",
+        "地板"
       ],
       "character_ids": [
         "char_1",
@@ -113,58 +104,48 @@
       "prop_ids": [
         "prop_1"
       ],
-      "action": "穿白色襯衫的男生將花束遞向穿綠色洋裝的女生",
-      "visual_description": "穿白色襯衫的男生伸手將花束送給穿綠色洋裝的女生",
-      "shot_type": "Medium Shot",
+      "action": "穿白色襯衫的男生將花束遞給穿綠色洋裝的女生，女生伸出雙手接過花束",
+      "visual_description": "男生的手將花束向前遞出，女生的手正在接觸花束",
+      "shot_type": "Close-up",
       "camera_angle": "Eye-level",
       "camera_movement": "Static",
-      "duration_seconds": 4.0,
+      "duration_seconds": 3.0,
       "expressions": {
         "char_1": "平靜",
         "char_2": "平靜"
       },
       "lighting": "Natural daylight",
       "state_before": {
-        "char_1": {
-          "position": "站立"
-        },
-        "char_2": {
-          "position": "站立"
-        },
         "prop_1": {
-          "holder": "男生",
-          "location": "男生手上",
-          "status": "完整"
+          "current_holder": "男生",
+          "current_location": "男生手中",
+          "status": "完好"
         }
       },
       "state_after": {
-        "char_1": {
-          "position": "站立"
-        },
-        "char_2": {
-          "position": "站立"
-        },
         "prop_1": {
-          "holder": "女生",
-          "location": "女生手上",
-          "status": "完整"
+          "current_holder": "女生",
+          "current_location": "女生手中",
+          "status": "完好"
         }
       },
-      "location_en": "a simple indoor or outdoor neutral space",
-      "scene_en": "a simple neutral space with soft daylight and clean background",
+      "location_en": "a bright indoor room",
+      "scene_en": "a clean indoor room with smooth walls and flat floor, soft daylight",
       "environment_en": [
-        "ground"
+        "walls",
+        "floor"
       ],
-      "shot_type_en": "medium shot",
-      "action_en": "the man in a white shirt extends his hands forward to pass the bouquet of flowers to the woman in a green dress",
+      "shot_type_en": "close-up",
+      "action_en": "the man hands the flower bouquet to the woman, and the woman reaches out to take it",
       "lighting_en": "natural daylight"
     },
     {
       "shot_id": 3,
       "location": "未指定",
-      "scene_description": "一個簡潔的場景，背景為柔和的光線與空間",
+      "scene_description": "一個光線明亮的室內環境，背景簡潔，地面平坦",
       "environment_elements": [
-        "地面"
+        "牆壁",
+        "地板"
       ],
       "character_ids": [
         "char_1",
@@ -173,8 +154,8 @@
       "prop_ids": [
         "prop_1"
       ],
-      "action": "穿綠色洋裝的女生接過花束，拿在手上",
-      "visual_description": "穿綠色洋裝的女生手上拿著花束，穿白色襯衫的男生站在一旁",
+      "action": "穿綠色洋裝的女生手持花束，穿白色襯衫的男生站在一旁",
+      "visual_description": "穿綠色洋裝的女生手中拿著花束，穿白色襯衫的男生站在旁邊",
       "shot_type": "Medium Shot",
       "camera_angle": "Eye-level",
       "camera_movement": "Static",
@@ -185,38 +166,27 @@
       },
       "lighting": "Natural daylight",
       "state_before": {
-        "char_1": {
-          "position": "站立"
-        },
-        "char_2": {
-          "position": "站立"
-        },
         "prop_1": {
-          "holder": "女生",
-          "location": "女生手上",
-          "status": "完整"
+          "current_holder": "女生",
+          "current_location": "女生手中",
+          "status": "完好"
         }
       },
       "state_after": {
-        "char_1": {
-          "position": "站立"
-        },
-        "char_2": {
-          "position": "站立"
-        },
         "prop_1": {
-          "holder": "女生",
-          "location": "女生手上",
-          "status": "完整"
+          "current_holder": "女生",
+          "current_location": "女生手中",
+          "status": "完好"
         }
       },
-      "location_en": "a simple indoor or outdoor neutral space",
-      "scene_en": "a simple neutral space with soft daylight and clean background",
+      "location_en": "a bright indoor room",
+      "scene_en": "a clean indoor room with smooth walls and flat floor, soft daylight",
       "environment_en": [
-        "ground"
+        "walls",
+        "floor"
       ],
       "shot_type_en": "medium shot",
-      "action_en": "the woman in a green dress holds the bouquet of flowers in her hands",
+      "action_en": "the woman holds the flower bouquet in her hands, while the man stands beside her",
       "lighting_en": "natural daylight"
     }
   ]

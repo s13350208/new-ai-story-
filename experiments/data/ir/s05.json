@@ -10,14 +10,14 @@
       "current_clothing": "黃色雨衣",
       "name_en": "the woman",
       "identity_en": "an East Asian woman in her early 20s, long glossy black hair with soft side bangs, slim build, small delicate doll-like face, large bright eyes, fair flawless skin",
-      "clothing_en": "a bright yellow waterproof raincoat"
+      "clothing_en": "a bright yellow waterproof hooded raincoat"
     }
   },
   "props": {
     "prop_1": {
       "prop_id": "prop_1",
       "name": "雨傘",
-      "description": "外觀未指定的雨傘",
+      "description": "外觀未指定的手持雨傘",
       "original_owner": "女子",
       "current_holder": "女子",
       "current_wearer": "未指定",
@@ -25,86 +25,69 @@
       "status": "撐開",
       "is_fixed_in_scene": false,
       "name_en": "umbrella",
-      "description_en": "a standard open umbrella"
-    },
-    "prop_2": {
-      "prop_id": "prop_2",
-      "name": "黃色雨衣",
-      "description": "女子穿著的黃色雨衣",
-      "original_owner": "女子",
-      "current_holder": "未指定",
-      "current_wearer": "女子",
-      "current_location": "女子身上",
-      "status": "穿著中",
-      "is_fixed_in_scene": false,
-      "name_en": "yellow raincoat",
-      "description_en": "a bright yellow waterproof raincoat worn by the woman"
+      "description_en": "a standard handheld umbrella"
     }
   },
   "shots": [
     {
       "shot_id": 1,
       "location": "未指定",
-      "scene_description": "下雨天的街道，地面濕潤",
+      "scene_description": "雨天的街道，地面濕潤，背景有模糊的建築與街道景觀",
       "environment_elements": [
         "街道",
-        "雨"
+        "雨滴"
       ],
       "character_ids": [
         "char_1"
       ],
       "prop_ids": [
-        "prop_1",
-        "prop_2"
+        "prop_1"
       ],
-      "action": "穿黃色雨衣的女子撐著傘站在街道上準備行走",
-      "visual_description": "穿著黃色雨衣的女子手持撐開的雨傘，站在雨中的街道上",
-      "shot_type": "中景",
+      "action": "穿黃色雨衣的女子站在街道上撐著雨傘準備前行",
+      "visual_description": "女子穿著黃色雨衣，手上撐著雨傘，站在雨中的街道上",
+      "shot_type": "寬景",
       "camera_angle": "平視",
-      "camera_movement": "固定",
+      "camera_movement": "靜止",
       "duration_seconds": 3.0,
       "expressions": {
         "char_1": "平靜"
       },
       "lighting": "陰天自然光",
       "state_before": {
-        "char_1": "站在街道起點",
-        "prop_1": "在女子手中並撐開",
-        "prop_2": "穿在女子身上"
+        "char_1": "站在街道上",
+        "prop_1": "撐開在女子手中"
       },
       "state_after": {
-        "char_1": "站在街道起點",
-        "prop_1": "在女子手中並撐開",
-        "prop_2": "穿在女子身上"
+        "char_1": "站在街道上",
+        "prop_1": "撐開在女子手中"
       },
-      "location_en": "a wet city street on a rainy day",
-      "scene_en": "a wet asphalt street during a rainy day, overcast sky, soft daylight reflecting on the puddles",
+      "location_en": "a quiet residential street",
+      "scene_en": "a wet residential street lined with buildings, rainy weather, puddles on the pavement, soft overcast daylight",
       "environment_en": [
         "street",
-        "rain"
+        "raindrops"
       ],
-      "shot_type_en": "medium shot",
-      "action_en": "the woman wearing a yellow raincoat stands on a wet street holding an open umbrella in her right hand",
-      "lighting_en": "overcast natural daylight"
+      "shot_type_en": "wide shot",
+      "action_en": "the woman stands on the wet street holding the umbrella above her head",
+      "lighting_en": "soft overcast daylight"
     },
     {
       "shot_id": 2,
       "location": "未指定",
-      "scene_description": "下雨天的街道，地面濕潤",
+      "scene_description": "雨天的街道，背景是街道與細雨",
       "environment_elements": [
         "街道",
-        "雨"
+        "雨滴"
       ],
       "character_ids": [
         "char_1"
       ],
       "prop_ids": [
-        "prop_1",
-        "prop_2"
+        "prop_1"
       ],
-      "action": "穿黃色雨衣的女子撐著傘沿著街道向前走",
-      "visual_description": "穿著黃色雨衣的女子手持撐開的雨傘，漫步走過街道",
-      "shot_type": "全景",
+      "action": "穿黃色雨衣的女子在雨天撐傘走過街道",
+      "visual_description": "女子穿著黃色雨衣，手撐雨傘，沿著街道向前走",
+      "shot_type": "中景",
       "camera_angle": "平視",
       "camera_movement": "跟拍",
       "duration_seconds": 4.0,
@@ -113,69 +96,64 @@
       },
       "lighting": "陰天自然光",
       "state_before": {
-        "char_1": "站在街道起點",
-        "prop_1": "在女子手中並撐開",
-        "prop_2": "穿在女子身上"
+        "char_1": "站在街道上",
+        "prop_1": "撐開在女子手中"
       },
       "state_after": {
-        "char_1": "走到街道中段",
-        "prop_1": "在女子手中並撐開",
-        "prop_2": "穿在女子身上"
+        "char_1": "走在街道中段",
+        "prop_1": "撐開在女子手中"
       },
-      "location_en": "a wet city street on a rainy day",
-      "scene_en": "a wet asphalt street during a rainy day, overcast sky, soft daylight reflecting on the puddles",
+      "location_en": "a quiet residential street",
+      "scene_en": "a wet residential street, rainy weather, soft overcast daylight",
       "environment_en": [
         "street",
-        "rain"
+        "raindrops"
       ],
-      "shot_type_en": "wide shot",
-      "action_en": "the woman wearing a yellow raincoat walks along the wet street holding an open umbrella",
-      "lighting_en": "overcast natural daylight"
+      "shot_type_en": "medium shot",
+      "action_en": "the woman walks along the street holding the umbrella in her right hand",
+      "lighting_en": "soft overcast daylight"
     },
     {
       "shot_id": 3,
       "location": "未指定",
-      "scene_description": "下雨天的街道，地面濕潤",
+      "scene_description": "雨天的街道末端，遠處有模糊街景",
       "environment_elements": [
         "街道",
-        "雨"
+        "雨滴"
       ],
       "character_ids": [
         "char_1"
       ],
       "prop_ids": [
-        "prop_1",
-        "prop_2"
+        "prop_1"
       ],
-      "action": "穿黃色雨衣的女子撐著傘走過街道並繼續前行",
-      "visual_description": "穿著黃色雨衣的女子手持撐開的雨傘，走過街道的遠端",
-      "shot_type": "中景",
+      "action": "穿黃色雨衣的女子撐著雨傘繼續往前走，身影漸漸遠去",
+      "visual_description": "女子撐著雨傘穿過街道，背影向前移動",
+      "shot_type": "全景",
       "camera_angle": "平視",
-      "camera_movement": "固定",
+      "camera_movement": "靜止",
       "duration_seconds": 3.0,
       "expressions": {
         "char_1": "平靜"
       },
       "lighting": "陰天自然光",
       "state_before": {
-        "char_1": "走到街道中段",
-        "prop_1": "在女子手中並撐開",
-        "prop_2": "穿在女子身上"
+        "char_1": "走在街道中段",
+        "prop_1": "撐開在女子手中"
       },
       "state_after": {
-        "char_1": "完成走過街道動作",
-        "prop_1": "在女子手中並撐開",
-        "prop_2": "穿在女子身上"
+        "char_1": "走過街道遠去",
+        "prop_1": "撐開在女子手中"
       },
-      "location_en": "a wet city street on a rainy day",
-      "scene_en": "a wet asphalt street during a rainy day, overcast sky, soft daylight reflecting on the puddles",
+      "location_en": "a quiet residential street",
+      "scene_en": "a wet residential street stretching into the distance, rainy weather, soft overcast daylight",
       "environment_en": [
         "street",
-        "rain"
+        "raindrops"
       ],
-      "shot_type_en": "medium shot",
-      "action_en": "the woman wearing a yellow raincoat walks past the camera along the wet street holding an open umbrella",
-      "lighting_en": "overcast natural daylight"
+      "shot_type_en": "full shot",
+      "action_en": "the woman walks forward along the street holding the umbrella",
+      "lighting_en": "soft overcast daylight"
     }
   ]
 }
