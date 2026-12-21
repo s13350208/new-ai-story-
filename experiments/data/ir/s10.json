@@ -1,0 +1,159 @@
+{
+  "story_id": "short_story",
+  "style": "manhua_cg",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "穿紅色洋裝的女子",
+      "gender": "女",
+      "appearance": "未指定",
+      "current_clothing": "紅色洋裝",
+      "name_en": "the woman",
+      "identity_en": "an East Asian woman in her mid 20s, long wavy black hair, slim build, elegant face, expressive dark eyes, fair smooth skin",
+      "clothing_en": "a vibrant red long sleeve dress"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "手機",
+      "description": "外觀未指定的智慧型手機",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
+      "current_wearer": "未指定",
+      "current_location": "char_1的手上",
+      "status": "待機中",
+      "is_fixed_in_scene": false,
+      "name_en": "smartphone",
+      "description_en": "a sleek modern smartphone with a dark screen"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "夜晚的街道",
+      "scene_description": "夜晚的街道，周圍有微弱的路燈光線",
+      "environment_elements": [
+        "路燈",
+        "街道"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "穿紅色洋裝的女子站在夜晚的街道上，手裡拿著手機，等待朋友",
+      "visual_description": "女子站在街頭，手中握著手機，環顧四周等待",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Night street lighting",
+      "state_before": {
+        "char_1": "站立在夜晚的街道上",
+        "prop_1": "被char_1拿在手上"
+      },
+      "state_after": {
+        "char_1": "站立在夜晚的街道上",
+        "prop_1": "被char_1拿在手上"
+      },
+      "location_en": "a night street",
+      "scene_en": "a night street with dim street lighting",
+      "environment_en": [
+        "street light",
+        "street"
+      ],
+      "shot_type_en": "medium shot",
+      "action_en": "the woman stands on the night street, holding the smartphone, waiting for a friend",
+      "lighting_en": "night street lighting"
+    },
+    {
+      "shot_id": 2,
+      "location": "夜晚的街道",
+      "scene_description": "夜晚的街道，周圍有微弱的路燈光線",
+      "environment_elements": [
+        "路燈",
+        "街道"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "穿紅色洋裝的女子在夜晚的街道上拿著手機，低頭查看螢幕等待朋友",
+      "visual_description": "女子低頭看著手上的手機螢幕，維持等待姿態",
+      "shot_type": "Close-up",
+      "camera_angle": "Slight high angle",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "專注"
+      },
+      "lighting": "Night street lighting",
+      "state_before": {
+        "char_1": "站立在夜晚的街道上",
+        "prop_1": "被char_1拿在手上"
+      },
+      "state_after": {
+        "char_1": "站立在夜晚的街道上",
+        "prop_1": "被char_1拿在手上"
+      },
+      "location_en": "a night street",
+      "scene_en": "a night street with dim street lighting",
+      "environment_en": [
+        "street light",
+        "street"
+      ],
+      "shot_type_en": "close-up",
+      "action_en": "the woman holds the smartphone in her hands, checking the screen on the night street",
+      "lighting_en": "night street lighting"
+    },
+    {
+      "shot_id": 3,
+      "location": "夜晚的街道",
+      "scene_description": "夜晚的街道，周圍有微弱的路燈光線",
+      "environment_elements": [
+        "路燈",
+        "街道"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "穿紅色洋裝的女子在夜晚的街道上繼續拿著手機等待朋友",
+      "visual_description": "女子拿著手機站在街上，持續等待",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Night street lighting",
+      "state_before": {
+        "char_1": "站立在夜晚的街道上",
+        "prop_1": "被char_1拿在手上"
+      },
+      "state_after": {
+        "char_1": "站立在夜晚的街道上",
+        "prop_1": "被char_1拿在手上"
+      },
+      "location_en": "a night street",
+      "scene_en": "a night street with dim street lighting",
+      "environment_en": [
+        "street light",
+        "street"
+      ],
+      "shot_type_en": "medium shot",
+      "action_en": "the woman stands on the night street, holding the smartphone, waiting",
+      "lighting_en": "night street lighting"
+    }
+  ]
+}

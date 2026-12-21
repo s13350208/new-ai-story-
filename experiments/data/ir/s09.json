@@ -1,0 +1,169 @@
+{
+  "story_id": "short_story",
+  "style": "manhua_cg",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "男子",
+      "gender": "男",
+      "appearance": "未指定",
+      "current_clothing": "黑色西裝",
+      "name_en": "the man",
+      "identity_en": "an East Asian man in his mid 30s, short neat black hair, slim athletic build, sharp jawline, delicate handsome features, clear defined eyes, fair clean skin",
+      "clothing_en": "a formal black business suit and white dress shirt"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "電話",
+      "description": "黑色辦公電話，外觀未指定",
+      "original_owner": "未指定",
+      "current_holder": "char_1",
+      "current_wearer": "未指定",
+      "current_location": "辦公室桌子",
+      "status": "放置在桌上準備接聽",
+      "is_fixed_in_scene": false,
+      "name_en": "a desk phone",
+      "description_en": "a black office desk phone with buttons, modern design"
+    },
+    "prop_2": {
+      "prop_id": "prop_2",
+      "name": "辦公室桌子",
+      "description": "木質辦公桌，外觀未指定",
+      "original_owner": "未指定",
+      "current_holder": "未指定",
+      "current_wearer": "未指定",
+      "current_location": "辦公室",
+      "status": "固定於場景中",
+      "is_fixed_in_scene": true,
+      "name_en": "an office desk",
+      "description_en": "a flat wooden office desk, rectangular shape"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "辦公室",
+      "scene_description": "整潔的辦公室內部，擺放著辦公桌與電話",
+      "environment_elements": [
+        "辦公室桌子"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿黑色西裝的男子站在辦公室桌前，準備拿起電話",
+      "visual_description": "穿黑色西裝的男子站在辦公室桌前，桌上放著一部電話",
+      "shot_type": "中景",
+      "camera_angle": "平視",
+      "camera_movement": "固定",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "室內白光",
+      "state_before": {
+        "char_1": "位於辦公室桌前",
+        "prop_1": "放在辦公室桌上"
+      },
+      "state_after": {
+        "char_1": "位於辦公室桌前",
+        "prop_1": "被男子拿起準備接聽"
+      },
+      "location_en": "an indoor office workspace",
+      "scene_en": "an indoor office workspace with a wooden desk and clean walls, soft interior lighting",
+      "environment_en": [
+        "office desk"
+      ],
+      "shot_type_en": "medium shot",
+      "action_en": "the man stands in front of the office desk, reaching toward the desk phone with his right hand",
+      "lighting_en": "indoor white light"
+    },
+    {
+      "shot_id": 2,
+      "location": "辦公室",
+      "scene_description": "整潔的辦公室內部，辦公桌前",
+      "environment_elements": [
+        "辦公室桌子"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿黑色西裝的男子在辦公室桌前拿起電話準備接聽",
+      "visual_description": "穿黑色西裝的男子將電話拿起靠近耳邊",
+      "shot_type": "特寫",
+      "camera_angle": "平視",
+      "camera_movement": "固定",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "室內白光",
+      "state_before": {
+        "char_1": "位於辦公室桌前",
+        "prop_1": "被男子拿起準備接聽"
+      },
+      "state_after": {
+        "char_1": "位於辦公室桌前",
+        "prop_1": "被男子拿在手中接聽電話"
+      },
+      "location_en": "an indoor office workspace",
+      "scene_en": "an indoor office workspace with a wooden desk and clean walls, soft interior lighting",
+      "environment_en": [
+        "office desk"
+      ],
+      "shot_type_en": "close-up shot",
+      "action_en": "the man picks up the desk phone from the office desk and holds it near his ear with his right hand",
+      "lighting_en": "indoor white light"
+    },
+    {
+      "shot_id": 3,
+      "location": "辦公室",
+      "scene_description": "整潔的辦公室內部，辦公桌前",
+      "environment_elements": [
+        "辦公室桌子"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿黑色西裝的男子在辦公室桌前接聽電話中",
+      "visual_description": "穿黑色西裝的男子手持電話正在通話狀態",
+      "shot_type": "中景",
+      "camera_angle": "平視",
+      "camera_movement": "固定",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "室內白光",
+      "state_before": {
+        "char_1": "位於辦公室桌前",
+        "prop_1": "被男子拿在手中接聽電話"
+      },
+      "state_after": {
+        "char_1": "位於辦公室桌前",
+        "prop_1": "被男子拿在手中接聽電話"
+      },
+      "location_en": "an indoor office workspace",
+      "scene_en": "an indoor office workspace with a wooden desk and clean walls, soft interior lighting",
+      "environment_en": [
+        "office desk"
+      ],
+      "shot_type_en": "medium shot",
+      "action_en": "the man holds the desk phone to his ear with his right hand, standing by the office desk",
+      "lighting_en": "indoor white light"
+    }
+  ]
+}

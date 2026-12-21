@@ -1,0 +1,203 @@
+{
+  "story_id": "short_story",
+  "style": "manhua_cg",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "女生A",
+      "gender": "女",
+      "appearance": "未指定",
+      "current_clothing": "未指定",
+      "name_en": "",
+      "identity_en": "an East Asian woman in her early 20s, long glossy black hair with soft side bangs, slim build, small delicate doll-like face, large bright eyes, fair flawless skin",
+      "clothing_en": "a neat white school uniform shirt and a dark pleated skirt"
+    },
+    "char_2": {
+      "character_id": "char_2",
+      "name": "女生B",
+      "gender": "女",
+      "appearance": "未指定",
+      "current_clothing": "未指定",
+      "name_en": "",
+      "identity_en": "an East Asian woman in her early 20s, short neat black hair, slim build, gentle oval face, bright clear eyes, fair clean skin",
+      "clothing_en": "a neat white school uniform shirt and a dark pleated skirt"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "便當",
+      "description": "外觀未指定的便當盒，裡面裝有食物",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
+      "current_wearer": "未指定",
+      "current_location": "操場",
+      "status": "未食用",
+      "is_fixed_in_scene": false,
+      "name_en": "bento box",
+      "description_en": "a small rectangular plastic bento box filled with food"
+    },
+    "prop_2": {
+      "prop_id": "prop_2",
+      "name": "便當",
+      "description": "外觀未指定的便當盒，裡面裝有食物",
+      "original_owner": "char_2",
+      "current_holder": "char_2",
+      "current_wearer": "未指定",
+      "current_location": "操場",
+      "status": "未食用",
+      "is_fixed_in_scene": false,
+      "name_en": "bento box",
+      "description_en": "a small rectangular plastic bento box filled with food"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "操場",
+      "scene_description": "開闊的戶外操場，陽光灑在跑道與草地上",
+      "environment_elements": [
+        "跑道",
+        "草地"
+      ],
+      "character_ids": [
+        "char_1",
+        "char_2"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "兩位穿制服的女生坐在操場上，各自拿著便當準備用餐",
+      "visual_description": "兩位女生坐在操場邊，手中各拿一個便當盒",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "平靜",
+        "char_2": "平靜"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "在操場，未進食",
+        "char_2": "在操場，未進食",
+        "prop_1": "在char_1手上，未食用",
+        "prop_2": "在char_2手上，未食用"
+      },
+      "state_after": {
+        "char_1": "在操場，準備進食",
+        "char_2": "在操場，準備進食",
+        "prop_1": "在char_1手上，未食用",
+        "prop_2": "在char_2手上，未食用"
+      },
+      "location_en": "a school playground",
+      "scene_en": "a wide school playground with running tracks and green grass, bright daylight",
+      "environment_en": [
+        "running track",
+        "green grass"
+      ],
+      "shot_type_en": "wide shot",
+      "action_en": "the two women sit together on the school playground, each holding a bento box in her hands",
+      "lighting_en": "natural daylight"
+    },
+    {
+      "shot_id": 2,
+      "location": "操場",
+      "scene_description": "開闊的戶外操場，陽光灑在跑道與草地上",
+      "environment_elements": [
+        "跑道",
+        "草地"
+      ],
+      "character_ids": [
+        "char_1",
+        "char_2"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "兩位穿制服的女生在操場一起吃便當",
+      "visual_description": "兩位女生一起坐在操場上用餐，拿著便當夾取食物",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜",
+        "char_2": "平靜"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "在操場，準備進食",
+        "char_2": "在操場，準備進食",
+        "prop_1": "在char_1手上，未食用",
+        "prop_2": "在char_2手上，未食用"
+      },
+      "state_after": {
+        "char_1": "在操場，正在進食",
+        "char_2": "在操場，正在進食",
+        "prop_1": "在char_1手上，食用中",
+        "prop_2": "在char_2手上，食用中"
+      },
+      "location_en": "a school playground",
+      "scene_en": "a wide school playground with running tracks and green grass, bright daylight",
+      "environment_en": [
+        "running track",
+        "green grass"
+      ],
+      "shot_type_en": "medium shot",
+      "action_en": "the two women eat from their bento boxes together on the school playground",
+      "lighting_en": "natural daylight"
+    },
+    {
+      "shot_id": 3,
+      "location": "操場",
+      "scene_description": "開闊的戶外操場，陽光灑在跑道與草地上",
+      "environment_elements": [
+        "跑道",
+        "草地"
+      ],
+      "character_ids": [
+        "char_1",
+        "char_2"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "兩位穿制服的女生在操場享用便當完畢",
+      "visual_description": "兩位女生坐在操場上，手持便當，用餐接近尾聲",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "平靜",
+        "char_2": "平靜"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "在操場，正在進食",
+        "char_2": "在操場，正在進食",
+        "prop_1": "在char_1手上，食用中",
+        "prop_2": "在char_2手上，食用中"
+      },
+      "state_after": {
+        "char_1": "在操場，進食完畢",
+        "char_2": "在操場，進食完畢",
+        "prop_1": "在char_1手上，已食用",
+        "prop_2": "在char_2手上，已食用"
+      },
+      "location_en": "a school playground",
+      "scene_en": "a wide school playground with running tracks and green grass, bright daylight",
+      "environment_en": [
+        "running track",
+        "green grass"
+      ],
+      "shot_type_en": "medium shot",
+      "action_en": "the two women finish eating their bento boxes together on the school playground",
+      "lighting_en": "natural daylight"
+    }
+  ]
+}

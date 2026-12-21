@@ -1,0 +1,187 @@
+{
+  "story_id": "short_story",
+  "style": "manhua_cg",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "男生",
+      "gender": "男",
+      "appearance": "未指定",
+      "current_clothing": "灰色連帽外套",
+      "name_en": "the man",
+      "identity_en": "an East Asian man in his mid 20s, short neat black hair, slim athletic build, sharp jawline, delicate handsome features, clear defined eyes, fair clean skin",
+      "clothing_en": "a gray hooded sweatshirt"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "書",
+      "description": "外觀未指定的書籍",
+      "original_owner": "男生",
+      "current_holder": "男生",
+      "current_wearer": "未指定",
+      "current_location": "公園長椅",
+      "status": "翻開閱讀中",
+      "is_fixed_in_scene": false,
+      "name_en": "book",
+      "description_en": "a standard paperback book with pages open"
+    },
+    "prop_2": {
+      "prop_id": "prop_2",
+      "name": "公園長椅",
+      "description": "公園裡的木質長椅",
+      "original_owner": "未指定",
+      "current_holder": "未指定",
+      "current_wearer": "未指定",
+      "current_location": "公園",
+      "status": "固定放置",
+      "is_fixed_in_scene": true,
+      "name_en": "park bench",
+      "description_en": "a wooden park bench fixed on the ground"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "公園",
+      "scene_description": "戶外公園環境，設有木質長椅，周圍有綠樹與草地",
+      "environment_elements": [
+        "公園長椅",
+        "樹木",
+        "草地"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "灰色連帽外套的男生坐在公園長椅上，手裡拿著書準備閱讀",
+      "visual_description": "穿著灰色連帽外套的男生坐在公園長椅上，手上拿著書",
+      "shot_type": "中景",
+      "camera_angle": "平視",
+      "camera_movement": "固定",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "自然日光",
+      "state_before": {
+        "char_1": "站立或未入座",
+        "prop_1": "未翻開",
+        "prop_2": "空置"
+      },
+      "state_after": {
+        "char_1": "坐在長椅上",
+        "prop_1": "拿在手上",
+        "prop_2": "被男生坐著"
+      },
+      "location_en": "a public park",
+      "scene_en": "a public park with green trees, grass, and a paved walkway, soft daylight",
+      "environment_en": [
+        "park bench",
+        "trees",
+        "grass"
+      ],
+      "shot_type_en": "medium shot",
+      "action_en": "the man in a gray hooded sweatshirt sits on a wooden park bench, holding a book in his hands",
+      "lighting_en": "natural daylight"
+    },
+    {
+      "shot_id": 2,
+      "location": "公園",
+      "scene_description": "戶外公園環境，設有木質長椅，周圍有綠樹與草地",
+      "environment_elements": [
+        "公園長椅",
+        "樹木",
+        "草地"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "灰色連帽外套的男生坐在公園長椅上翻開書本閱讀",
+      "visual_description": "穿著灰色連帽外套的男生坐在公園長椅上專注看書",
+      "shot_type": "中景",
+      "camera_angle": "平視",
+      "camera_movement": "固定",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "專注"
+      },
+      "lighting": "自然日光",
+      "state_before": {
+        "char_1": "坐在長椅上",
+        "prop_1": "拿在手上",
+        "prop_2": "被男生坐著"
+      },
+      "state_after": {
+        "char_1": "坐在長椅上",
+        "prop_1": "翻開閱讀中",
+        "prop_2": "被男生坐著"
+      },
+      "location_en": "a public park",
+      "scene_en": "a public park with green trees, grass, and a paved walkway, soft daylight",
+      "environment_en": [
+        "park bench",
+        "trees",
+        "grass"
+      ],
+      "shot_type_en": "medium shot",
+      "action_en": "the man in a gray hooded sweatshirt sits on the park bench and reads the book",
+      "lighting_en": "natural daylight"
+    },
+    {
+      "shot_id": 3,
+      "location": "公園",
+      "scene_description": "戶外公園環境，設有木質長椅，周圍有綠樹與草地",
+      "environment_elements": [
+        "公園長椅",
+        "樹木",
+        "草地"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "灰色連帽外套的男生持續坐在公園長椅上看書",
+      "visual_description": "穿著灰色連帽外套的男生繼續坐在公園長椅上閱讀",
+      "shot_type": "全景",
+      "camera_angle": "平視",
+      "camera_movement": "固定",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "自然日光",
+      "state_before": {
+        "char_1": "坐在長椅上",
+        "prop_1": "翻開閱讀中",
+        "prop_2": "被男生坐著"
+      },
+      "state_after": {
+        "char_1": "坐在長椅上",
+        "prop_1": "翻開閱讀中",
+        "prop_2": "被男生坐著"
+      },
+      "location_en": "a public park",
+      "scene_en": "a public park with green trees, grass, and a paved walkway, soft daylight",
+      "environment_en": [
+        "park bench",
+        "trees",
+        "grass"
+      ],
+      "shot_type_en": "wide shot",
+      "action_en": "the man in a gray hooded sweatshirt continues reading the book on the park bench",
+      "lighting_en": "natural daylight"
+    }
+  ]
+}
